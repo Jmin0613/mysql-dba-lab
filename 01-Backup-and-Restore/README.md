@@ -24,13 +24,13 @@ Sakila의 백업을 생성하고, 별도의 MySQL 인스턴스에 복원했습�
 <details>
 <summary> 백업 완료 로그 보기 </summary>
 
-![백업 완료 로그](../docs/export-completed.png)
+![백업 완료 로그](../docs/backup-restore-images/export-completed.png)
 </details>
 
 <details>
 <summary> 복원 완료 로그 보기 </summary>
 
-![복원 완료 로그](../docs/import-completed.png)
+![복원 완료 로그](../docs/backup-restore-images/import-completed.png)
 </details>
 
 ## 검증 결과
@@ -39,33 +39,33 @@ Sakila의 백업을 생성하고, 별도의 MySQL 인스턴스에 복원했습�
 
 | 검증 항목 | 원본(3308)과 복원본(3309) 비교 결과 | 증빙 |
 | --- | --- | --- |
-| 1. 기본 테이블별 행 수 | 16개 테이블 모두 일치. 영화 1,000건, 재고 4,581건, 대여 16,044건, 결제 16,044건 | [행 수 비교](../docs/row-count-comparison.png) |
-| 2. 결제 금액 합계 | 양쪽 모두 `67,406.56`으로 일치 | [결제 합계 비교](../docs/payment-total-comparison.png) |
-| 3. 결제 테이블의 키 정의 | `payment_id` 기본 키 1개와 외래 키 3개의 컬럼 및 참조 대상 일치 | [PK·FK 비교](../docs/payment-key-comparison.png) |
-| 4. 결제·대여·영화 조인 | 결제 ID `1`, 금액 `2.99`, 대여 ID `76`, 영화 `PATIENT SISTER` 일치 | [조인 결과 비교](../docs/payment-join-comparison.png) |
+| 1. 기본 테이블별 행 수 | 16개 테이블 모두 일치. 영화 1,000건, 재고 4,581건, 대여 16,044건, 결제 16,044건 | [행 수 비교](../docs/backup-restore-images/row-count-comparison.png) |
+| 2. 결제 금액 합계 | 양쪽 모두 `67,406.56`으로 일치 | [결제 합계 비교](../docs/backup-restore-images/payment-total-comparison.png) |
+| 3. 결제 테이블의 키 정의 | `payment_id` 기본 키 1개와 외래 키 3개의 컬럼 및 참조 대상 일치 | [PK·FK 비교](../docs/backup-restore-images/payment-key-comparison.png) |
+| 4. 결제·대여·영화 조인 | 결제 ID `1`, 금액 `2.99`, 대여 ID `76`, 영화 `PATIENT SISTER` 일치 | [조인 결과 비교](../docs/backup-restore-images/payment-join-comparison.png) |
 
 <details>
 <summary> 1. 기본 테이블별 행 수 비교 </summary>
 
-![기본 테이블별 행 수 비교](../docs/row-count-comparison.png)
+![기본 테이블별 행 수 비교](../docs/backup-restore-images/row-count-comparison.png)
 </details>
 
 <details>
 <summary> 2. 결제 금액 합계 비교 </summary>
 
-![결제 금액 합계 비교](../docs/payment-total-comparison.png)
+![결제 금액 합계 비교](../docs/backup-restore-images/payment-total-comparison.png)
 </details>
 
 <details>
 <summary> 3. 결제 테이블 PK, FK 비교 </summary>
 
-![결제 테이블 PK·FK 비교](../docs/payment-key-comparison.png)
+![결제 테이블 PK·FK 비교](../docs/backup-restore-images/payment-key-comparison.png)
 </details>
 
 <details>
 <summary> 4. 특정 결제와 연결된 대여·영화 정보를 비교 </summary>
 
-![결제·대여·영화 조인 결과 비교](../docs/payment-join-comparison.png)
+![결제·대여·영화 조인 결과 비교](../docs/backup-restore-images/payment-join-comparison.png)
 </details>
 
 
