@@ -1,0 +1,86 @@
+{
+  "run_id": "25a5acc62d364b57bf413cb48ca11ef0",
+  "db_port": 3309,
+  "db_evidence": "live_mysql",
+  "compared_fields": [
+    "order_id",
+    "run_id",
+    "order_number"
+  ],
+  "unique_log_orders": 3,
+  "db_orders": 3,
+  "log_order_counts": {
+    "requested": 3,
+    "committed": 3,
+    "insert_failed": 0,
+    "commit_unknown": 0
+  },
+  "issue_counts": {
+    "duplicate_events": 0,
+    "conflicting_result_events": 0,
+    "requested_without_result": 0,
+    "committed_missing_in_db": 0,
+    "error_present_in_db": 0,
+    "db_without_requested": 0,
+    "common_value_mismatches": 0
+  },
+  "issues": {
+    "duplicate_events": [],
+    "conflicting_result_events": [],
+    "requested_without_result": [],
+    "committed_missing_in_db": [],
+    "error_present_in_db": [],
+    "db_without_requested": [],
+    "common_value_mismatches": []
+  },
+  "orders": [
+    {
+      "order_id": "1e7d2d2bc6a14600b2a9ea5f47be16f7",
+      "log_order_numbers": [
+        2
+      ],
+      "log_events": {
+        "requested": 1,
+        "committed": 1
+      },
+      "logged_errors": [],
+      "db_order": {
+        "order_id": "1e7d2d2bc6a14600b2a9ea5f47be16f7",
+        "run_id": "25a5acc62d364b57bf413cb48ca11ef0",
+        "order_number": 2
+      }
+    },
+    {
+      "order_id": "309c4927c59345d28ee9cd53d8c1e065",
+      "log_order_numbers": [
+        3
+      ],
+      "log_events": {
+        "requested": 1,
+        "committed": 1
+      },
+      "logged_errors": [],
+      "db_order": {
+        "order_id": "309c4927c59345d28ee9cd53d8c1e065",
+        "run_id": "25a5acc62d364b57bf413cb48ca11ef0",
+        "order_number": 3
+      }
+    },
+    {
+      "order_id": "790672328eb342848c883f46b1a5cc93",
+      "log_order_numbers": [
+        1
+      ],
+      "log_events": {
+        "requested": 1,
+        "committed": 1
+      },
+      "logged_errors": [],
+      "db_order": {
+        "order_id": "790672328eb342848c883f46b1a5cc93",
+        "run_id": "25a5acc62d364b57bf413cb48ca11ef0",
+        "order_number": 1
+      }
+    }
+  ]
+}

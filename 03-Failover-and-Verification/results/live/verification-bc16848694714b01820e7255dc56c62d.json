@@ -1,0 +1,116 @@
+{
+  "run_id": "bc16848694714b01820e7255dc56c62d",
+  "db_port": 3309,
+  "db_evidence": "live_mysql",
+  "compared_fields": [
+    "order_id",
+    "run_id",
+    "order_number"
+  ],
+  "unique_log_orders": 5,
+  "db_orders": 4,
+  "log_order_counts": {
+    "requested": 5,
+    "committed": 4,
+    "insert_failed": 1,
+    "commit_unknown": 0
+  },
+  "issue_counts": {
+    "duplicate_events": 0,
+    "conflicting_result_events": 0,
+    "requested_without_result": 0,
+    "committed_missing_in_db": 0,
+    "error_present_in_db": 0,
+    "db_without_requested": 0,
+    "common_value_mismatches": 0
+  },
+  "issues": {
+    "duplicate_events": [],
+    "conflicting_result_events": [],
+    "requested_without_result": [],
+    "committed_missing_in_db": [],
+    "error_present_in_db": [],
+    "db_without_requested": [],
+    "common_value_mismatches": []
+  },
+  "orders": [
+    {
+      "order_id": "1a461e5c8f0c4adb99d13692912d5be4",
+      "log_order_numbers": [
+        4
+      ],
+      "log_events": {
+        "requested": 1,
+        "committed": 1
+      },
+      "logged_errors": [],
+      "db_order": {
+        "order_id": "1a461e5c8f0c4adb99d13692912d5be4",
+        "run_id": "bc16848694714b01820e7255dc56c62d",
+        "order_number": 4
+      }
+    },
+    {
+      "order_id": "2d80be01a83147a5999263305631e142",
+      "log_order_numbers": [
+        1
+      ],
+      "log_events": {
+        "requested": 1,
+        "committed": 1
+      },
+      "logged_errors": [],
+      "db_order": {
+        "order_id": "2d80be01a83147a5999263305631e142",
+        "run_id": "bc16848694714b01820e7255dc56c62d",
+        "order_number": 1
+      }
+    },
+    {
+      "order_id": "c8644326d0964a069abb5db3d0cdbd84",
+      "log_order_numbers": [
+        5
+      ],
+      "log_events": {
+        "requested": 1,
+        "insert_failed": 1
+      },
+      "logged_errors": [
+        "2013 (HY000): Lost connection to MySQL server during query"
+      ],
+      "db_order": null
+    },
+    {
+      "order_id": "d28a672196804503a9e2697f9984db4c",
+      "log_order_numbers": [
+        2
+      ],
+      "log_events": {
+        "requested": 1,
+        "committed": 1
+      },
+      "logged_errors": [],
+      "db_order": {
+        "order_id": "d28a672196804503a9e2697f9984db4c",
+        "run_id": "bc16848694714b01820e7255dc56c62d",
+        "order_number": 2
+      }
+    },
+    {
+      "order_id": "db6519537a3143f794b59ba7235c9d1b",
+      "log_order_numbers": [
+        3
+      ],
+      "log_events": {
+        "requested": 1,
+        "committed": 1
+      },
+      "logged_errors": [],
+      "db_order": {
+        "order_id": "db6519537a3143f794b59ba7235c9d1b",
+        "run_id": "bc16848694714b01820e7255dc56c62d",
+        "order_number": 3
+      }
+    }
+  ]
+}
