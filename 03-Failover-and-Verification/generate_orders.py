@@ -49,7 +49,8 @@ with mysql.connector.connect(
 ) as connection:
     with connection.cursor() as cursor:
         # 주문 5건 생성하여 INSERT
-        for order_number in range(1, 6):
+        order_count = 60;
+        for order_number in range(1, order_count+1):
             order_id = uuid4().hex
             created_at_utc = datetime.now(timezone.utc).replace(tzinfo=None)
 
@@ -77,8 +78,8 @@ with mysql.connector.connect(
 
             write_log("committed", order_number, order_id) # LOG: 커밋 완료 기록
 
-            print(f"주문 {order_number}/5 커밋 완료 | run_id={run_id} | order_id={order_id}")
+            print(f"주문 {order_number}/{order_count} 커밋 완료 | run_id={run_id} | order_id={order_id}")
 
             # 1초 간격으로 넣어주기
-            if order_number < 5:
+            if order_number < order_count:
                 time.sleep(1)

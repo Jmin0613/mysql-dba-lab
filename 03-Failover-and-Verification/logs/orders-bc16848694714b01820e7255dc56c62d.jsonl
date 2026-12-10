@@ -1,0 +1,10 @@
+{"timestamp_utc": "2026-12-10T11:56:47.591495+00:00", "event": "requested", "run_id": "bc16848694714b01820e7255dc56c62d", "order_number": 1, "order_id": "2d80be01a83147a5999263305631e142"}
+{"timestamp_utc": "2026-12-10T11:56:47.595468+00:00", "event": "committed", "run_id": "bc16848694714b01820e7255dc56c62d", "order_number": 1, "order_id": "2d80be01a83147a5999263305631e142"}
+{"timestamp_utc": "2026-12-10T11:56:48.596104+00:00", "event": "requested", "run_id": "bc16848694714b01820e7255dc56c62d", "order_number": 2, "order_id": "d28a672196804503a9e2697f9984db4c"}
+{"timestamp_utc": "2026-12-10T11:56:48.599868+00:00", "event": "committed", "run_id": "bc16848694714b01820e7255dc56c62d", "order_number": 2, "order_id": "d28a672196804503a9e2697f9984db4c"}
+{"timestamp_utc": "2026-12-10T11:56:49.600652+00:00", "event": "requested", "run_id": "bc16848694714b01820e7255dc56c62d", "order_number": 3, "order_id": "db6519537a3143f794b59ba7235c9d1b"}
+{"timestamp_utc": "2026-12-10T11:56:49.604244+00:00", "event": "committed", "run_id": "bc16848694714b01820e7255dc56c62d", "order_number": 3, "order_id": "db6519537a3143f794b59ba7235c9d1b"}
+{"timestamp_utc": "2026-12-10T11:56:50.604842+00:00", "event": "requested", "run_id": "bc16848694714b01820e7255dc56c62d", "order_number": 4, "order_id": "1a461e5c8f0c4adb99d13692912d5be4"}
+{"timestamp_utc": "2026-12-10T11:56:50.619620+00:00", "event": "committed", "run_id": "bc16848694714b01820e7255dc56c62d", "order_number": 4, "order_id": "1a461e5c8f0c4adb99d13692912d5be4"}
+{"timestamp_utc": "2026-12-10T11:56:51.620831+00:00", "event": "requested", "run_id": "bc16848694714b01820e7255dc56c62d", "order_number": 5, "order_id": "c8644326d0964a069abb5db3d0cdbd84"}
+{"timestamp_utc": "2026-12-10T11:56:51.621474+00:00", "event": "insert_failed", "run_id": "bc16848694714b01820e7255dc56c62d", "order_number": 5, "order_id": "c8644326d0964a069abb5db3d0cdbd84", "error": "2013 (HY000): Lost connection to MySQL server during query"}
