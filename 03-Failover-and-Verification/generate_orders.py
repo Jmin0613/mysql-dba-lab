@@ -41,15 +41,15 @@ def write_log(event, order_number, order_id, **details):
 # mysql 연결 생성
 with mysql.connector.connect(
         host="127.0.0.1",
-        port=3308,
+        port=3309,
         database="sakila",
         user=username,
         password=password,
         autocommit=False, # 자동 커밋 비활성화
 ) as connection:
     with connection.cursor() as cursor:
-        # 주문 5건 생성하여 INSERT
-        order_count = 60;
+        # 주문 order_count만큼 생성하여 INSERT
+        order_count = 3
         for order_number in range(1, order_count+1):
             order_id = uuid4().hex
             created_at_utc = datetime.now(timezone.utc).replace(tzinfo=None)
