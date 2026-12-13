@@ -1,0 +1,534 @@
+Windows PowerShell 5.1
+Copyright (C) Microsoft Corporation. All rights reserved.
+
+PS C:\Users\jumin> & 'C:\Program Files\MySQL\MySQL Server 8.0\bin\mysqlbinlog.exe' --no-defaults --base64-output=DECODE-ROWS -vv --start-position=1034 'C:\Users\jumin\mysql_workspace\source-data\binlog.000003'
+
+The proper term is pseudo_replica_mode, but we use this compatibility alias
+
+to make the statement usable on server versions 8.0.24 and older.
+
+/!50530 SET @@SESSION.PSEUDO_SLAVE_MODE=1/;
+/!50003 SET @OLD_COMPLETION_TYPE=@@COMPLETION_TYPE,COMPLETION_TYPE=0/;
+DELIMITER /!/;
+
+at 157
+
+#261210 16:01:08 server id 3308  end_log_pos 126 CRC32 0xbd298f66       Start: binlog v 4, server v 8.0.46 created 261210 16:01:08 at startup
+ROLLBACK/!/;
+
+at 1034
+
+#261210 17:57:38 server id 3308  end_log_pos 1113 CRC32 0xe7ccb769      Anonymous_GTID  last_committed=2        sequence_number=3       rbr_only=yes    original_committed_timestamp=1796893058216928   immediate_commit_timestamp=1796893058216928     transaction_length=396
+/!50718 SET TRANSACTION ISOLATION LEVEL READ COMMITTED//!/;
+
+original_commit_timestamp=1796893058216928 (2026-12-10 17:57:38.216928 대한민국 표준시)
+
+immediate_commit_timestamp=1796893058216928 (2026-12-10 17:57:38.216928 대한민국 표준시)
+
+/!80001 SET @@session.original_commit_timestamp=1796893058216928//!/;
+/!80014 SET @@session.original_server_version=80046//!/;
+/!80014 SET @@session.immediate_server_version=80046//!/;
+SET @@SESSION.GTID_NEXT= 'ANONYMOUS'/!/;
+
+at 1113
+
+#261210 17:57:38 server id 3308  end_log_pos 1198 CRC32 0x76e805c2      Query   thread_id=15    exec_time=0     error_code=0
+SET TIMESTAMP=1796893058/!/;
+SET @@session.pseudo_thread_id=15/!/;
+SET @@session.foreign_key_checks=1, @@session.sql_auto_is_null=0, @@session.unique_checks=1, @@session.autocommit=1/!/;
+SET @@session.sql_mode=1168113696/!/;
+SET @@session.auto_increment_increment=1, @@session.auto_increment_offset=1/!/;
+/!\C utf8mb4 //!/;
+SET @@session.character_set_client=255,@@session.collation_connection=255,@@session.collation_server=255/!/;
+SET @@session.time_zone='SYSTEM'/!/;
+SET @@session.lc_time_names=0/!/;
+SET @@session.collation_database=DEFAULT/!/;
+/!80011 SET @@session.default_collation_for_utf8mb4=255//!/;
+BEGIN
+/!/;
+
+at 1198
+
+#261210 17:57:38 server id 3308  end_log_pos 1280 CRC32 0x064deb87      Table_map: sakila.failover_lab_order mapped to number 99
+
+has_generated_invisible_primary_key=0
+
+at 1280
+
+#261210 17:57:38 server id 3308  end_log_pos 1399 CRC32 0x5e2f4985      Write_rows: table id 99 flags: STMT_END_F
+
+INSERT INTO sakila.failover_lab_order
+
+SET
+
+@1='2218e7c595664004a03decb2f6d90240' /* STRING(128) meta=65152 nullable=0 is_null=0 */
+
+@2='4e189470f0454fdea6cae4d5f9501b80' /* STRING(128) meta=65152 nullable=0 is_null=0 */
+
+@3=1 /* INT meta=0 nullable=0 is_null=0 */
+
+@4=12.50 /* DECIMAL(10,2) meta=2562 nullable=0 is_null=0 */
+
+@5='2026-12-10 08:57:38.215136' /* DATETIME(6) meta=6 nullable=0 is_null=0 */
+
+at 1399
+
+#261210 17:57:38 server id 3308  end_log_pos 1430 CRC32 0x2a51d0ec      Xid = 158
+COMMIT/!/;
+
+at 1430
+
+#261210 17:57:39 server id 3308  end_log_pos 1509 CRC32 0xced95de1      Anonymous_GTID  last_committed=3        sequence_number=4       rbr_only=yes    original_committed_timestamp=1796893059218933   immediate_commit_timestamp=1796893059218933     transaction_length=396
+/!50718 SET TRANSACTION ISOLATION LEVEL READ COMMITTED//!/;
+
+original_commit_timestamp=1796893059218933 (2026-12-10 17:57:39.218933 대한민국 표준시)
+
+immediate_commit_timestamp=1796893059218933 (2026-12-10 17:57:39.218933 대한민국 표준시)
+
+/!80001 SET @@session.original_commit_timestamp=1796893059218933//!/;
+/!80014 SET @@session.original_server_version=80046//!/;
+/!80014 SET @@session.immediate_server_version=80046//!/;
+SET @@SESSION.GTID_NEXT= 'ANONYMOUS'/!/;
+
+at 1509
+
+#261210 17:57:39 server id 3308  end_log_pos 1594 CRC32 0x369001c0      Query   thread_id=15    exec_time=0     error_code=0
+SET TIMESTAMP=1796893059/!/;
+BEGIN
+/!/;
+
+at 1594
+
+#261210 17:57:39 server id 3308  end_log_pos 1676 CRC32 0xa9ac5b5b      Table_map: sakila.failover_lab_order mapped to number 99
+
+has_generated_invisible_primary_key=0
+
+at 1676
+
+#261210 17:57:39 server id 3308  end_log_pos 1795 CRC32 0x7c2307aa      Write_rows: table id 99 flags: STMT_END_F
+
+INSERT INTO sakila.failover_lab_order
+
+SET
+
+@1='aa3e1715f7d84f64a848da95e3a5b96d' /* STRING(128) meta=65152 nullable=0 is_null=0 */
+
+@2='4e189470f0454fdea6cae4d5f9501b80' /* STRING(128) meta=65152 nullable=0 is_null=0 */
+
+@3=2 /* INT meta=0 nullable=0 is_null=0 */
+
+@4=12.50 /* DECIMAL(10,2) meta=2562 nullable=0 is_null=0 */
+
+@5='2026-12-10 08:57:39.217830' /* DATETIME(6) meta=6 nullable=0 is_null=0 */
+
+at 1795
+
+#261210 17:57:39 server id 3308  end_log_pos 1826 CRC32 0x85cf1be4      Xid = 160
+COMMIT/!/;
+
+at 1826
+
+#261210 17:57:40 server id 3308  end_log_pos 1905 CRC32 0x1142abad      Anonymous_GTID  last_committed=4        sequence_number=5       rbr_only=yes    original_committed_timestamp=1796893060220732   immediate_commit_timestamp=1796893060220732     transaction_length=396
+/!50718 SET TRANSACTION ISOLATION LEVEL READ COMMITTED//!/;
+
+original_commit_timestamp=1796893060220732 (2026-12-10 17:57:40.220732 대한민국 표준시)
+
+immediate_commit_timestamp=1796893060220732 (2026-12-10 17:57:40.220732 대한민국 표준시)
+
+/!80001 SET @@session.original_commit_timestamp=1796893060220732//!/;
+/!80014 SET @@session.original_server_version=80046//!/;
+/!80014 SET @@session.immediate_server_version=80046//!/;
+SET @@SESSION.GTID_NEXT= 'ANONYMOUS'/!/;
+
+at 1905
+
+#261210 17:57:40 server id 3308  end_log_pos 1990 CRC32 0x20582a0f      Query   thread_id=15    exec_time=0     error_code=0
+SET TIMESTAMP=1796893060/!/;
+BEGIN
+/!/;
+
+at 1990
+
+#261210 17:57:40 server id 3308  end_log_pos 2072 CRC32 0xa505fc2d      Table_map: sakila.failover_lab_order mapped to number 99
+
+has_generated_invisible_primary_key=0
+
+at 2072
+
+#261210 17:57:40 server id 3308  end_log_pos 2191 CRC32 0xad35a656      Write_rows: table id 99 flags: STMT_END_F
+
+INSERT INTO sakila.failover_lab_order
+
+SET
+
+@1='5c3283c1b8d84ed38de92b68ff092ad0' /* STRING(128) meta=65152 nullable=0 is_null=0 */
+
+@2='4e189470f0454fdea6cae4d5f9501b80' /* STRING(128) meta=65152 nullable=0 is_null=0 */
+
+@3=3 /* INT meta=0 nullable=0 is_null=0 */
+
+@4=12.50 /* DECIMAL(10,2) meta=2562 nullable=0 is_null=0 */
+
+@5='2026-12-10 08:57:40.219491' /* DATETIME(6) meta=6 nullable=0 is_null=0 */
+
+at 2191
+
+#261210 17:57:40 server id 3308  end_log_pos 2222 CRC32 0x9bc9f1e5      Xid = 162
+COMMIT/!/;
+
+at 2222
+
+#261210 17:57:41 server id 3308  end_log_pos 2301 CRC32 0x90b1a081      Anonymous_GTID  last_committed=5        sequence_number=6       rbr_only=yes    original_committed_timestamp=1796893061223855   immediate_commit_timestamp=1796893061223855     transaction_length=396
+/!50718 SET TRANSACTION ISOLATION LEVEL READ COMMITTED//!/;
+
+original_commit_timestamp=1796893061223855 (2026-12-10 17:57:41.223855 대한민국 표준시)
+
+immediate_commit_timestamp=1796893061223855 (2026-12-10 17:57:41.223855 대한민국 표준시)
+
+/!80001 SET @@session.original_commit_timestamp=1796893061223855//!/;
+/!80014 SET @@session.original_server_version=80046//!/;
+/!80014 SET @@session.immediate_server_version=80046//!/;
+SET @@SESSION.GTID_NEXT= 'ANONYMOUS'/!/;
+
+at 2301
+
+#261210 17:57:41 server id 3308  end_log_pos 2386 CRC32 0x899d82e8      Query   thread_id=15    exec_time=0     error_code=0
+SET TIMESTAMP=1796893061/!/;
+BEGIN
+/!/;
+
+at 2386
+
+#261210 17:57:41 server id 3308  end_log_pos 2468 CRC32 0x6b5714ed      Table_map: sakila.failover_lab_order mapped to number 99
+
+has_generated_invisible_primary_key=0
+
+at 2468
+
+#261210 17:57:41 server id 3308  end_log_pos 2587 CRC32 0xabc067e3      Write_rows: table id 99 flags: STMT_END_F
+
+INSERT INTO sakila.failover_lab_order
+
+SET
+
+@1='9c46572db9fc475fb58f50e6881af6f0' /* STRING(128) meta=65152 nullable=0 is_null=0 */
+
+@2='4e189470f0454fdea6cae4d5f9501b80' /* STRING(128) meta=65152 nullable=0 is_null=0 */
+
+@3=4 /* INT meta=0 nullable=0 is_null=0 */
+
+@4=12.50 /* DECIMAL(10,2) meta=2562 nullable=0 is_null=0 */
+
+@5='2026-12-10 08:57:41.221339' /* DATETIME(6) meta=6 nullable=0 is_null=0 */
+
+at 2587
+
+#261210 17:57:41 server id 3308  end_log_pos 2618 CRC32 0xaf1b0afd      Xid = 164
+COMMIT/!/;
+
+at 2618
+
+#261210 17:57:42 server id 3308  end_log_pos 2697 CRC32 0x3dfbb53d      Anonymous_GTID  last_committed=6        sequence_number=7       rbr_only=yes    original_committed_timestamp=1796893062227871   immediate_commit_timestamp=1796893062227871     transaction_length=396
+/!50718 SET TRANSACTION ISOLATION LEVEL READ COMMITTED//!/;
+
+original_commit_timestamp=1796893062227871 (2026-12-10 17:57:42.227871 대한민국 표준시)
+
+immediate_commit_timestamp=1796893062227871 (2026-12-10 17:57:42.227871 대한민국 표준시)
+
+/!80001 SET @@session.original_commit_timestamp=1796893062227871//!/;
+/!80014 SET @@session.original_server_version=80046//!/;
+/!80014 SET @@session.immediate_server_version=80046//!/;
+SET @@SESSION.GTID_NEXT= 'ANONYMOUS'/!/;
+
+at 2697
+
+#261210 17:57:42 server id 3308  end_log_pos 2782 CRC32 0xe545b4a3      Query   thread_id=15    exec_time=0     error_code=0
+SET TIMESTAMP=1796893062/!/;
+BEGIN
+/!/;
+
+at 2782
+
+#261210 17:57:42 server id 3308  end_log_pos 2864 CRC32 0xd4582234      Table_map: sakila.failover_lab_order mapped to number 99
+
+has_generated_invisible_primary_key=0
+
+at 2864
+
+#261210 17:57:42 server id 3308  end_log_pos 2983 CRC32 0xcfc5f5fa      Write_rows: table id 99 flags: STMT_END_F
+
+INSERT INTO sakila.failover_lab_order
+
+SET
+
+@1='ad4a3dd48e454631beacc62280ae753b' /* STRING(128) meta=65152 nullable=0 is_null=0 */
+
+@2='4e189470f0454fdea6cae4d5f9501b80' /* STRING(128) meta=65152 nullable=0 is_null=0 */
+
+@3=5 /* INT meta=0 nullable=0 is_null=0 */
+
+@4=12.50 /* DECIMAL(10,2) meta=2562 nullable=0 is_null=0 */
+
+@5='2026-12-10 08:57:42.224801' /* DATETIME(6) meta=6 nullable=0 is_null=0 */
+
+at 2983
+
+#261210 17:57:42 server id 3308  end_log_pos 3014 CRC32 0xc0d5344c      Xid = 166
+COMMIT/!/;
+
+at 3014
+
+#261210 18:13:06 server id 3308  end_log_pos 3093 CRC32 0x4ba745cb      Anonymous_GTID  last_committed=7        sequence_number=8       rbr_only=yes    original_committed_timestamp=1796893986155412   immediate_commit_timestamp=1796893986155412     transaction_length=396
+/!50718 SET TRANSACTION ISOLATION LEVEL READ COMMITTED//!/;
+
+original_commit_timestamp=1796893986155412 (2026-12-10 18:13:06.155412 대한민국 표준시)
+
+immediate_commit_timestamp=1796893986155412 (2026-12-10 18:13:06.155412 대한민국 표준시)
+
+/!80001 SET @@session.original_commit_timestamp=1796893986155412//!/;
+/!80014 SET @@session.original_server_version=80046//!/;
+/!80014 SET @@session.immediate_server_version=80046//!/;
+SET @@SESSION.GTID_NEXT= 'ANONYMOUS'/!/;
+
+at 3093
+
+#261210 18:13:06 server id 3308  end_log_pos 3178 CRC32 0x15993bb9      Query   thread_id=16    exec_time=0     error_code=0
+SET TIMESTAMP=1796893986/!/;
+BEGIN
+/!/;
+
+at 3178
+
+#261210 18:13:06 server id 3308  end_log_pos 3260 CRC32 0x287a1958      Table_map: sakila.failover_lab_order mapped to number 99
+
+has_generated_invisible_primary_key=0
+
+at 3260
+
+#261210 18:13:06 server id 3308  end_log_pos 3379 CRC32 0xb8574e7f      Write_rows: table id 99 flags: STMT_END_F
+
+INSERT INTO sakila.failover_lab_order
+
+SET
+
+@1='c59344894efe40b1aa4ef906b884790b' /* STRING(128) meta=65152 nullable=0 is_null=0 */
+
+@2='f2c853efe63642cd8386579b893fadd0' /* STRING(128) meta=65152 nullable=0 is_null=0 */
+
+@3=1 /* INT meta=0 nullable=0 is_null=0 */
+
+@4=12.50 /* DECIMAL(10,2) meta=2562 nullable=0 is_null=0 */
+
+@5='2026-12-10 09:13:06.153860' /* DATETIME(6) meta=6 nullable=0 is_null=0 */
+
+at 3379
+
+#261210 18:13:06 server id 3308  end_log_pos 3410 CRC32 0xe3d3e562      Xid = 192
+COMMIT/!/;
+
+at 3410
+
+#261210 18:13:07 server id 3308  end_log_pos 3489 CRC32 0xf44c57fe      Anonymous_GTID  last_committed=8        sequence_number=9       rbr_only=yes    original_committed_timestamp=1796893987157913   immediate_commit_timestamp=1796893987157913     transaction_length=396
+/!50718 SET TRANSACTION ISOLATION LEVEL READ COMMITTED//!/;
+
+original_commit_timestamp=1796893987157913 (2026-12-10 18:13:07.157913 대한민국 표준시)
+
+immediate_commit_timestamp=1796893987157913 (2026-12-10 18:13:07.157913 대한민국 표준시)
+
+/!80001 SET @@session.original_commit_timestamp=1796893987157913//!/;
+/!80014 SET @@session.original_server_version=80046//!/;
+/!80014 SET @@session.immediate_server_version=80046//!/;
+SET @@SESSION.GTID_NEXT= 'ANONYMOUS'/!/;
+
+at 3489
+
+#261210 18:13:07 server id 3308  end_log_pos 3574 CRC32 0x865cd880      Query   thread_id=16    exec_time=0     error_code=0
+SET TIMESTAMP=1796893987/!/;
+BEGIN
+/!/;
+
+at 3574
+
+#261210 18:13:07 server id 3308  end_log_pos 3656 CRC32 0x25630925      Table_map: sakila.failover_lab_order mapped to number 99
+
+has_generated_invisible_primary_key=0
+
+at 3656
+
+#261210 18:13:07 server id 3308  end_log_pos 3775 CRC32 0x71fd8d0d      Write_rows: table id 99 flags: STMT_END_F
+
+INSERT INTO sakila.failover_lab_order
+
+SET
+
+@1='dec8716cbaa84914b702eb16f578e727' /* STRING(128) meta=65152 nullable=0 is_null=0 */
+
+@2='f2c853efe63642cd8386579b893fadd0' /* STRING(128) meta=65152 nullable=0 is_null=0 */
+
+@3=2 /* INT meta=0 nullable=0 is_null=0 */
+
+@4=12.50 /* DECIMAL(10,2) meta=2562 nullable=0 is_null=0 */
+
+@5='2026-12-10 09:13:07.156483' /* DATETIME(6) meta=6 nullable=0 is_null=0 */
+
+at 3775
+
+#261210 18:13:07 server id 3308  end_log_pos 3806 CRC32 0xdb36eb5f      Xid = 194
+COMMIT/!/;
+
+at 3806
+
+#261210 18:13:08 server id 3308  end_log_pos 3885 CRC32 0xfba856e6      Anonymous_GTID  last_committed=9        sequence_number=10      rbr_only=yes    original_committed_timestamp=1796893988160533   immediate_commit_timestamp=1796893988160533     transaction_length=396
+/!50718 SET TRANSACTION ISOLATION LEVEL READ COMMITTED//!/;
+
+original_commit_timestamp=1796893988160533 (2026-12-10 18:13:08.160533 대한민국 표준시)
+
+immediate_commit_timestamp=1796893988160533 (2026-12-10 18:13:08.160533 대한민국 표준시)
+
+/!80001 SET @@session.original_commit_timestamp=1796893988160533//!/;
+/!80014 SET @@session.original_server_version=80046//!/;
+/!80014 SET @@session.immediate_server_version=80046//!/;
+SET @@SESSION.GTID_NEXT= 'ANONYMOUS'/!/;
+
+at 3885
+
+#261210 18:13:08 server id 3308  end_log_pos 3970 CRC32 0x0589e658      Query   thread_id=16    exec_time=0     error_code=0
+SET TIMESTAMP=1796893988/!/;
+BEGIN
+/!/;
+
+at 3970
+
+#261210 18:13:08 server id 3308  end_log_pos 4052 CRC32 0x4c5899a2      Table_map: sakila.failover_lab_order mapped to number 99
+
+has_generated_invisible_primary_key=0
+
+at 4052
+
+#261210 18:13:08 server id 3308  end_log_pos 4171 CRC32 0x87d4e992      Write_rows: table id 99 flags: STMT_END_F
+
+INSERT INTO sakila.failover_lab_order
+
+SET
+
+@1='b60ce61162cd48c7b110151161719146' /* STRING(128) meta=65152 nullable=0 is_null=0 */
+
+@2='f2c853efe63642cd8386579b893fadd0' /* STRING(128) meta=65152 nullable=0 is_null=0 */
+
+@3=3 /* INT meta=0 nullable=0 is_null=0 */
+
+@4=12.50 /* DECIMAL(10,2) meta=2562 nullable=0 is_null=0 */
+
+@5='2026-12-10 09:13:08.158979' /* DATETIME(6) meta=6 nullable=0 is_null=0 */
+
+at 4171
+
+#261210 18:13:08 server id 3308  end_log_pos 4202 CRC32 0xb0642a79      Xid = 196
+COMMIT/!/;
+
+at 4202
+
+#261210 18:13:09 server id 3308  end_log_pos 4281 CRC32 0x5492b376      Anonymous_GTID  last_committed=10       sequence_number=11      rbr_only=yes    original_committed_timestamp=1796893989164539   immediate_commit_timestamp=1796893989164539     transaction_length=396
+/!50718 SET TRANSACTION ISOLATION LEVEL READ COMMITTED//!/;
+
+original_commit_timestamp=1796893989164539 (2026-12-10 18:13:09.164539 대한민국 표준시)
+
+immediate_commit_timestamp=1796893989164539 (2026-12-10 18:13:09.164539 대한민국 표준시)
+
+/!80001 SET @@session.original_commit_timestamp=1796893989164539//!/;
+/!80014 SET @@session.original_server_version=80046//!/;
+/!80014 SET @@session.immediate_server_version=80046//!/;
+SET @@SESSION.GTID_NEXT= 'ANONYMOUS'/!/;
+
+at 4281
+
+#261210 18:13:09 server id 3308  end_log_pos 4366 CRC32 0x6f0d7685      Query   thread_id=16    exec_time=0     error_code=0
+SET TIMESTAMP=1796893989/!/;
+BEGIN
+/!/;
+
+at 4366
+
+#261210 18:13:09 server id 3308  end_log_pos 4448 CRC32 0x79f7b28e      Table_map: sakila.failover_lab_order mapped to number 99
+
+has_generated_invisible_primary_key=0
+
+at 4448
+
+#261210 18:13:09 server id 3308  end_log_pos 4567 CRC32 0xcacb3b20      Write_rows: table id 99 flags: STMT_END_F
+
+INSERT INTO sakila.failover_lab_order
+
+SET
+
+@1='c50e8e9cd3ff4ba499f1f6491ed25663' /* STRING(128) meta=65152 nullable=0 is_null=0 */
+
+@2='f2c853efe63642cd8386579b893fadd0' /* STRING(128) meta=65152 nullable=0 is_null=0 */
+
+@3=4 /* INT meta=0 nullable=0 is_null=0 */
+
+@4=12.50 /* DECIMAL(10,2) meta=2562 nullable=0 is_null=0 */
+
+@5='2026-12-10 09:13:09.161669' /* DATETIME(6) meta=6 nullable=0 is_null=0 */
+
+at 4567
+
+#261210 18:13:09 server id 3308  end_log_pos 4598 CRC32 0x8e6fad63      Xid = 198
+COMMIT/!/;
+
+at 4598
+
+#261210 18:13:10 server id 3308  end_log_pos 4677 CRC32 0xc7234a05      Anonymous_GTID  last_committed=11       sequence_number=12      rbr_only=yes    original_committed_timestamp=1796893990168731   immediate_commit_timestamp=1796893990168731     transaction_length=396
+/!50718 SET TRANSACTION ISOLATION LEVEL READ COMMITTED//!/;
+
+original_commit_timestamp=1796893990168731 (2026-12-10 18:13:10.168731 대한민국 표준시)
+
+immediate_commit_timestamp=1796893990168731 (2026-12-10 18:13:10.168731 대한민국 표준시)
+
+/!80001 SET @@session.original_commit_timestamp=1796893990168731//!/;
+/!80014 SET @@session.original_server_version=80046//!/;
+/!80014 SET @@session.immediate_server_version=80046//!/;
+SET @@SESSION.GTID_NEXT= 'ANONYMOUS'/!/;
+
+at 4677
+
+#261210 18:13:10 server id 3308  end_log_pos 4762 CRC32 0x79b71039      Query   thread_id=16    exec_time=0     error_code=0
+SET TIMESTAMP=1796893990/!/;
+BEGIN
+/!/;
+
+at 4762
+
+#261210 18:13:10 server id 3308  end_log_pos 4844 CRC32 0xf6212859      Table_map: sakila.failover_lab_order mapped to number 99
+
+has_generated_invisible_primary_key=0
+
+at 4844
+
+#261210 18:13:10 server id 3308  end_log_pos 4963 CRC32 0x5a89ca3d      Write_rows: table id 99 flags: STMT_END_F
+
+INSERT INTO sakila.failover_lab_order
+
+SET
+
+@1='c9c33080268541a49c039fe33a06f825' /* STRING(128) meta=65152 nullable=0 is_null=0 */
+
+@2='f2c853efe63642cd8386579b893fadd0' /* STRING(128) meta=65152 nullable=0 is_null=0 */
+
+@3=5 /* INT meta=0 nullable=0 is_null=0 */
+
+@4=12.50 /* DECIMAL(10,2) meta=2562 nullable=0 is_null=0 */
+
+@5='2026-12-10 09:13:10.165714' /* DATETIME(6) meta=6 nullable=0 is_null=0 */
+
+at 4963
+
+#261210 18:13:10 server id 3308  end_log_pos 4994 CRC32 0xbbee1b87      Xid = 200
+COMMIT/!/;
+SET @@SESSION.GTID_NEXT= 'AUTOMATIC' /* added by mysqlbinlog / /!*/;
+DELIMITER ;
+
+End of log file
+
+/!50003 SET COMPLETION_TYPE=@OLD_COMPLETION_TYPE/;
+/!50530 SET @@SESSION.PSEUDO_SLAVE_MODE=0/;
