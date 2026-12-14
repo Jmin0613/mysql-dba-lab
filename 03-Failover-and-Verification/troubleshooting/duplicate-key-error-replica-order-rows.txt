@@ -1,0 +1,75 @@
+> SELECT order_id, run_id, order_number, amount, created_at_utc
+FROM sakila.failover_lab_order
+WHERE run_id IN (
+    '4e189470f0454fdea6cae4d5f9501b80',
+    'f2c853efe63642cd8386579b893fadd0'
+)
+ORDER BY run_id, order_number
+
+******************** 1. row *********************
+      order_id: 2218e7c595664004a03decb2f6d90240
+        run_id: 4e189470f0454fdea6cae4d5f9501b80
+  order_number: 1
+        amount: 12.50
+created_at_utc: 2026-12-10 08:57:38.215136
+******************** 2. row *********************
+      order_id: aa3e1715f7d84f64a848da95e3a5b96d
+        run_id: 4e189470f0454fdea6cae4d5f9501b80
+  order_number: 2
+        amount: 12.50
+created_at_utc: 2026-12-10 08:57:39.217830
+******************** 3. row *********************
+      order_id: 5c3283c1b8d84ed38de92b68ff092ad0
+        run_id: 4e189470f0454fdea6cae4d5f9501b80
+  order_number: 3
+        amount: 12.50
+created_at_utc: 2026-12-10 08:57:40.219491
+******************** 4. row *********************
+      order_id: 9c46572db9fc475fb58f50e6881af6f0
+        run_id: 4e189470f0454fdea6cae4d5f9501b80
+  order_number: 4
+        amount: 12.50
+created_at_utc: 2026-12-10 08:57:41.221339
+******************** 5. row *********************
+      order_id: ad4a3dd48e454631beacc62280ae753b
+        run_id: 4e189470f0454fdea6cae4d5f9501b80
+  order_number: 5
+        amount: 12.50
+created_at_utc: 2026-12-10 08:57:42.224801
+******************** 6. row *********************
+      order_id: c59344894efe40b1aa4ef906b884790b
+        run_id: f2c853efe63642cd8386579b893fadd0
+  order_number: 1
+        amount: 12.50
+created_at_utc: 2026-12-10 09:13:06.153860
+******************** 7. row *********************
+      order_id: dec8716cbaa84914b702eb16f578e727
+        run_id: f2c853efe63642cd8386579b893fadd0
+  order_number: 2
+        amount: 12.50
+created_at_utc: 2026-12-10 09:13:07.156483
+******************** 8. row *********************
+      order_id: b60ce61162cd48c7b110151161719146
+        run_id: f2c853efe63642cd8386579b893fadd0
+  order_number: 3
+        amount: 12.50
+created_at_utc: 2026-12-10 09:13:08.158979
+******************** 9. row *********************
+      order_id: c50e8e9cd3ff4ba499f1f6491ed25663
+        run_id: f2c853efe63642cd8386579b893fadd0
+  order_number: 4
+        amount: 12.50
+created_at_utc: 2026-12-10 09:13:09.161669
+******************** 10. row *********************
+      order_id: c9c33080268541a49c039fe33a06f825
+        run_id: f2c853efe63642cd8386579b893fadd0
+  order_number: 5
+        amount: 12.50
+created_at_utc: 2026-12-10 09:13:10.165714
+******************** 11. row *********************
+      order_id: NULL
+        run_id: NULL
+  order_number: NULL
+        amount: NULL
+created_at_utc: NULL
+11 rows in set
