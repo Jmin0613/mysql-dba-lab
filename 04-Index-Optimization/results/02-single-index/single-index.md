@@ -14,6 +14,8 @@
 
 ## 측정 절차
 
+실행 계획과 조회 시간은 기준 측정에서 사용한 [explain.sql](../../01-Baseline/explain.sql)과 [measure-select.sql](../../01-Baseline/measure-select.sql)을 그대로 사용해 측정했습니다.
+
 1. `member_id`에 `idx_orders_member_id` 인덱스를 생성했습니다.
 2. 기준 측정과 같은 조회문에 `EXPLAIN`과 `EXPLAIN ANALYZE`를 적용했습니다.
 3. 일반 `SELECT`를 6회 실행했습니다. 첫 회는 워밍업으로 제외하고, 나머지 5회의 Workbench Duration과 Fetch 중앙값을 각각 계산했습니다.
