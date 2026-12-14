@@ -53,11 +53,11 @@ WHERE member_id = 417
 
 **적용 전**
 
-![단일 인덱스를 선택한 EXPLAIN 결과](./composite-before-explain.png)
+![단일 인덱스를 선택한 EXPLAIN 결과](images/composite-before-explain.png)
 
 **적용 후**
 
-![복합 인덱스를 선택한 EXPLAIN 결과](composite-after-explain.png)
+![복합 인덱스를 선택한 EXPLAIN 결과](images/composite-after-explain.png)
 
 </details>
 
@@ -66,11 +66,11 @@ WHERE member_id = 417
 
 **적용 전**
 
-![단일 인덱스로 500행을 조회하고 필터로 25행을 반환한 실행 계획](./composite-before-explain-analyze.png)
+![단일 인덱스로 500행을 조회하고 필터로 25행을 반환한 실행 계획](images/composite-before-explain-analyze.png)
 
 **적용 후**
 
-![복합 인덱스로 두 조건에 일치하는 25행을 반환한 실행 계획](composite-after-explain-analyze.png)
+![복합 인덱스로 두 조건에 일치하는 25행을 반환한 실행 계획](images/composite-after-explain-analyze.png)
 
 </details>
 
@@ -79,14 +79,14 @@ WHERE member_id = 417
 
 **적용 전** — 11번은 워밍업, 12~16번은 측정입니다.
 
-![복합 인덱스 적용 전 일반 SELECT 6회의 Duration과 Fetch](./composite-before-timings.png)
+![복합 인덱스 적용 전 일반 SELECT 6회의 Duration과 Fetch](images/composite-before-timings.png)
 
 **적용 후** — 23번은 워밍업, 24~28번은 측정입니다.
 
-![복합 인덱스 적용 후 일반 SELECT 6회의 Duration과 Fetch](composite-after-timings.png)
+![복합 인덱스 적용 후 일반 SELECT 6회의 Duration과 Fetch](images/composite-after-timings.png)
 
 </details>
 
 ## 조회 결과 대조
 
-[적용 전 CSV](./member-417-canceled-before-composite-index.csv)와 [적용 후 CSV](./member-417-canceled-after-composite-index.csv)를 `order_id` 기준으로 대조했습니다. 누락·추가·중복은 각각 0건이었으며, 취소 주문 25건의 6개 컬럼 값이 모두 일치했습니다.
+[적용 전 CSV](csv/member-417-canceled-before-composite-index.csv)와 [적용 후 CSV](csv/member-417-canceled-after-composite-index.csv)를 `order_id` 기준으로 대조했습니다. 누락·추가·중복은 각각 0건이었으며, 취소 주문 25건의 6개 컬럼 값이 모두 일치했습니다.

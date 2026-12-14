@@ -51,7 +51,7 @@ WHERE member_id = 417;
 
 `type = ref`와 `key = idx_orders_member_id`를 확인했습니다.
 
-![단일 인덱스 적용 후 EXPLAIN 실행 계획](./single-index-explain.png)
+![단일 인덱스 적용 후 EXPLAIN 실행 계획](images/single-index-explain.png)
 
 </details>
 
@@ -60,7 +60,7 @@ WHERE member_id = 417;
 
 실행 계획에 `Index lookup`이 표시됐으며, 실제 반환 행 수는 500행이었습니다.
 
-![단일 인덱스 조회의 실제 실행 결과와 반환 행 수](./single-index-explain-analyze.png)
+![단일 인덱스 조회의 실제 실행 결과와 반환 행 수](images/single-index-explain-analyze.png)
 
 </details>
 
@@ -69,9 +69,9 @@ WHERE member_id = 417;
 
 Workbench Action Output의 25번은 워밍업이며, 26~30번이 측정 대상입니다. 측정 5회 모두 Duration과 Fetch가 `0.000 sec`로 표시됐습니다. 표에는 이 표시값을 밀리초 단위로 기록했습니다.
 
-![일반 SELECT 6회의 Workbench Duration과 Fetch](./single-index-timings.png)
+![일반 SELECT 6회의 Workbench Duration과 Fetch](images/single-index-timings.png)
 </details>
 
 ## 조회 결과 대조
 
-[기준 측정 CSV](../01-baseline/member-417-no-secondary-index.csv)와 [단일 인덱스 적용 후 CSV](./member-417-single-index.csv)를 `order_id` 기준으로 대조했습니다. 누락·추가·중복 주문은 각각 0건이었으며, 주문 500건의 6개 컬럼 값이 모두 일치했습니다.
+[기준 측정 CSV](../01-baseline/csv/member-417-no-secondary-index.csv)와 [단일 인덱스 적용 후 CSV](csv/member-417-single-index.csv)를 `order_id` 기준으로 대조했습니다. 누락·추가·중복 주문은 각각 0건이었으며, 주문 500건의 6개 컬럼 값이 모두 일치했습니다.

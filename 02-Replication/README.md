@@ -37,30 +37,30 @@ Sakila를 사용하여 MySQL Source와 Replica 간 파일·위치 기반 복제�
 
 | 검증 항목 | 관측 결과 | 증빙 |
 | --- | --- | --- |
-| 초기 데이터 적재 | Replica에서 배우 200건, 결제 금액 합계 `67,406.56` 조회 | [초기 데이터 조회](../docs/replication-images/initial-data-verified.png) |
-| INSERT | 양쪽에서 `actor_id=201`, `REPLICA LAB_TEST` 조회 | [INSERT 비교](../docs/replication-images/insert-comparison.png) |
-| UPDATE | 동일한 행의 `last_name`이 양쪽에서 `LAB_UPDATED`로 변경 | [UPDATE 비교](../docs/replication-images/update-comparison.png) |
-| DELETE | `actor_id=201`의 조회 건수가 양쪽에서 0건 | [DELETE 비교](../docs/replication-images/delete-comparison.png) |
-| 복제 중단 | 3309에서 `STOP REPLICA` 실행 후 3308에 `PAUSE_TEST`를 추가했습니다. Source에서 1건, Replica에서 0건이 조회되었습니다. | [중단 중 비교](../docs/replication-images/replication-paused.png) |
-| 복제 재개 | 3309에서 `START REPLICA`를 실행한 뒤 Replica의 조회 결과가 0건에서 1건으로 바뀌었습니다. | [재개 후 조회](../docs/replication-images/replication-resumed.png) |
+| 초기 데이터 적재 | Replica에서 배우 200건, 결제 금액 합계 `67,406.56` 조회 | [초기 데이터 조회](images/initial-data-verified.png) |
+| INSERT | 양쪽에서 `actor_id=201`, `REPLICA LAB_TEST` 조회 | [INSERT 비교](images/insert-comparison.png) |
+| UPDATE | 동일한 행의 `last_name`이 양쪽에서 `LAB_UPDATED`로 변경 | [UPDATE 비교](images/update-comparison.png) |
+| DELETE | `actor_id=201`의 조회 건수가 양쪽에서 0건 | [DELETE 비교](images/delete-comparison.png) |
+| 복제 중단 | 3309에서 `STOP REPLICA` 실행 후 3308에 `PAUSE_TEST`를 추가했습니다. Source에서 1건, Replica에서 0건이 조회되었습니다. | [중단 중 비교](images/replication-paused.png) |
+| 복제 재개 | 3309에서 `START REPLICA`를 실행한 뒤 Replica의 조회 결과가 0건에서 1건으로 바뀌었습니다. | [재개 후 조회](images/replication-resumed.png) |
 
 <details>
 <summary>INSERT·UPDATE·DELETE 비교 화면</summary>
 
-![INSERT 후 양쪽에서 조회한 배우 행](../docs/replication-images/insert-comparison.png)
+![INSERT 후 양쪽에서 조회한 배우 행](images/insert-comparison.png)
 
-![UPDATE 후 양쪽에서 조회한 변경된 이름](../docs/replication-images/update-comparison.png)
+![UPDATE 후 양쪽에서 조회한 변경된 이름](images/update-comparison.png)
 
-![DELETE 후 양쪽에서 조회한 잔여 행 수](../docs/replication-images/delete-comparison.png)
+![DELETE 후 양쪽에서 조회한 잔여 행 수](images/delete-comparison.png)
 
 </details>
 
 <details>
 <summary>복제 중단·재개 비교 화면</summary>
 
-![복제 중단 중 Source 1건, Replica 0건](../docs/replication-images/replication-paused.png)
+![복제 중단 중 Source 1건, Replica 0건](images/replication-paused.png)
 
-![복제 재개 후 Replica 1건](../docs/replication-images/replication-resumed.png)
+![복제 재개 후 Replica 1건](images/replication-resumed.png)
 
 </details>
 

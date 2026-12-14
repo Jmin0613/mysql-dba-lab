@@ -45,7 +45,7 @@ MySQL은 주문 500,000행을 스캔한 뒤 `member_id = 417` 조건에 일치�
 
 `type = ALL`로 전체 테이블을 스캔하는 실행 계획이 표시됩니다.
 
-![보조 인덱스가 없는 상태의 EXPLAIN 결과](./baseline-explain.png)
+![보조 인덱스가 없는 상태의 EXPLAIN 결과](images/baseline-explain.png)
 
 </details>
 
@@ -54,7 +54,7 @@ MySQL은 주문 500,000행을 스캔한 뒤 `member_id = 417` 조건에 일치�
 
 전체 주문 500,000행을 스캔하고, 회원 417의 주문 500행을 반환했습니다.
 
-![전체 스캔과 필터 단계의 실제 행 수](./baseline-explain-analyze.png)
+![전체 스캔과 필터 단계의 실제 행 수](images/baseline-explain-analyze.png)
 
 </details>
 
@@ -63,6 +63,6 @@ MySQL은 주문 500,000행을 스캔한 뒤 `member_id = 417` 조건에 일치�
 
 MySQL Workbench의 **Action Output**에 표시된 Duration과 Fetch입니다. 첫 실행은 워밍업으로 제외하고 나머지 5회의 중앙값을 계산했습니다.
 
-![일반 SELECT의 Workbench Duration과 Fetch 측정값](./baseline-timings.png)
+![일반 SELECT의 Workbench Duration과 Fetch 측정값](images/baseline-timings.png)
 
 </details>
