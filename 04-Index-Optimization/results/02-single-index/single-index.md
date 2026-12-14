@@ -65,10 +65,9 @@ WHERE member_id = 417;
 <details>
 <summary> 일반 SELECT 조회 시간 보기 </summary>
 
-실행 계획에 `Index lookup`이 표시됐으며, 실제 반환 행 수는 500행이었습니다.
+Workbench Action Output의 25번은 워밍업이며, 26~30번이 측정 대상입니다. 측정 5회 모두 Duration과 Fetch가 `0.000 sec`로 표시됐습니다. 표에는 이 표시값을 밀리초 단위로 기록했습니다.
 
-![단일 인덱스 조회의 실제 실행 결과와 반환 행 수](./single-index-explain-analyze.png)
-
+![일반 SELECT 6회의 Workbench Duration과 Fetch](./single-index-timings.png)
 </details>
 
 ## 조회 결과 대조
